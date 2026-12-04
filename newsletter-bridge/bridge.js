@@ -14,7 +14,7 @@ window.addEventListener("message", async (event) => {
   let body
   if (msg.action === "subscribe" && msg.consent === true) {
     body = {action:"subscribe",email,pulse_hp:typeof msg.honeypot === "string" ? msg.honeypot.slice(0,120) : ""}
-  } else if (msg.action === "confirm" && typeof msg.code === "string" && /^\d{6}$/.test(msg.code)) {
+  } else if (msg.action === "confirm" && typeof msg.code === "string" && /^\d{8}$/.test(msg.code)) {
     body = {action:"confirm",email,code:msg.code,lists:{pulse:true,tech:false,wisdom:false,ownyourweb:false,labor:false}}
   } else return send("invalid_code")
   working = true
