@@ -19,16 +19,15 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..900,0..100&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="pulse-a.css?v=a-1" />
+  <link rel="stylesheet" href="pulse-a.css?v=a-2" />
   <link rel="stylesheet" href="style-a-glyphs.css?v=g-1" />
   <link rel="stylesheet" href="desk.css?v=d-1" />
-  <script type="module" src="pulse.js?v=pulse-13"></script>
   <script defer src="pulse-a.js?v=a-1"></script>
   <script defer src="desk.js?v=d-1"></script>
 </head>
-<body data-pulse-page="signup">
+<body>
   <script src="pulse-splash.js?v=s-1"></script>
-  <a class="skip-link" href="#signup-panel">Skip to sign up</a>
+  <a class="skip-link" href="#ig-signup">Skip to sign up</a>
 
   <!-- print texture + rough-edge filter -->
   <svg class="defs" aria-hidden="true" focusable="false">
@@ -69,47 +68,6 @@
           </ol>
         </div>
       </section>
-
-      <section class="card" id="signup-panel" aria-labelledby="panel-title">
-        <span class="stamp" aria-hidden="true">FREE</span>
-        <h2 id="panel-title">Get the updates</h2>
-        <p id="panel-status" class="panel-status" role="status" aria-live="polite"></p>
-
-        <form id="email-form">
-          <label for="email" class="lbl">Your email</label>
-          <div class="row">
-            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required placeholder="you@example.com" />
-            <button type="submit" class="go"><span>Send my code</span></button>
-          </div>
-
-          <fieldset class="list-pick">
-            <legend class="lbl">Lists <label class="all"><input type="checkbox" id="list-all" /> <span>Select all</span></label></legend>
-            <div class="chips">
-              <label class="chip" title="Premarket, midday and close in plain words, plus tech and WISDOM cards"><input type="checkbox" name="list_pulse" id="list-pulse" checked /><span>PULSE <small>3x daily</small><em>Premarket, midday and close in plain words, plus tech and WISDOM cards</em></span></label>
-              <label class="chip" title="Who is cutting jobs and who is hiring, every Monday"><input type="checkbox" name="list_labor" id="list-labor" /><span>LABOR BRIEF <small>Mondays</small><em>Who is cutting jobs and who is hiring, each week</em></span></label>
-            </div>
-          </fieldset>
-
-          <div class="hp" aria-hidden="true"><label for="pulse-hp">Leave this empty</label><input id="pulse-hp" name="pulse_hp" type="text" tabindex="-1" autocomplete="off" /></div>
-        </form>
-
-        <form id="code-form" hidden>
-          <p id="sent-to" class="sent-to"></p>
-          <label for="code" class="lbl">One-time code</label>
-          <div class="row">
-            <input id="code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" minlength="8" maxlength="8" pattern="[0-9]{8}" required placeholder="00000000" />
-            <button type="submit" class="go"><span>Confirm</span></button>
-          </div>
-          <div class="actions"><button id="resend-code" class="quiet" type="button">Send a new code</button><button id="change-email" class="quiet" type="button">Use a different email</button></div>
-        </form>
-
-        <div id="done-panel" hidden>
-          <p class="done-note">Leave any list from the link in any issue.</p>
-          <p class="actions"><a href="https://nasirr.innergintel.study/watchlist/">Open the Market Pulse desk</a></p>
-        </div>
-
-        <p class="privacy">Free. Only the lists you pick. Leave anytime.</p>
-      </section>
     </main>
 
     <div class="marquee" aria-hidden="true">
@@ -144,7 +102,6 @@
     <p class="no">No. 001 • INNERG INTEL • 2026</p>
     <p class="links"><a class="labor-link" href="/labor/">Labor brief</a><a href="https://www.youtube.com/@innergintel">YouTube @innergintel</a><span class="tag">#ROADTO1000</span></p>
   </footer>
-  <noscript><p class="noscript">JavaScript is required to confirm your email.</p></noscript>
 <script src="hub-nav.js" defer></script>
 </body>
 </html>
