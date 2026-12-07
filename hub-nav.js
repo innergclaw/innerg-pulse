@@ -1,6 +1,8 @@
 /*! hub-nav.js v2.0.5 (2026-12-05) ~ INNERG INTEL shared navigation.
  * LOCAL CHANGE (innerg-pulse, 2026-12-07, not yet in the canonical copy): the Pulse chip targets #tune-in
  * (the homepage Tune In card) and falls back to #signup-panel (/labor/). Port to innerg-intel-study before the next sync.
+ * LOCAL CHANGE (innerg-pulse): omit the Community membership group from Pulse sidebar, drawer, and footer.
+ * Preserve the Pulse-only exclusion when syncing the shared navigation.
  * Canonical source: innergclaw/innerg-intel-study, assets/hub-nav.js + assets/hub-nav.css.
  * Every INNERG INTEL site keeps an identical copy of both files (sync with
  * scripts/sync-hub-nav.sh in innerg-intel-study). Edit links ONLY in LINKS below.
@@ -50,9 +52,6 @@
     { label: 'Read + watch', items: [
       ['INNERG NEWSLETTER', 'https://innergintelligence.substack.com/'],
       ['YouTube', 'https://www.youtube.com/@innergintel']
-    ]},
-    { label: 'Community', items: [
-      ['INNERG ID MEMBERSHIP', 'https://nasirr.innergintel.study/membership/']
     ]}
   ];
   window.INNERG_NAV_LINKS = LINKS;
