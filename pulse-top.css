@@ -57,7 +57,8 @@
 .tn-quiet:hover{color:var(--red)}
 .tn-done{font:600 18px/1.3 var(--garamond)}
 #done-panel a{font:700 12px/1 var(--mono);letter-spacing:2px;text-transform:uppercase}
-.tn-note{margin-top:12px!important;padding:8px 10px;border:1.5px dashed var(--red);font:700 12px/1.4 var(--mono);letter-spacing:.5px;color:var(--red)}
+.tn-upcoming{display:none}
+.tn[data-show-upcoming-lists] .tn-upcoming{display:flex}
 .tn-status{margin-top:10px!important;min-height:1.2em;font:600 17px/1.3 var(--garamond);color:var(--muted)}
 .tn-status:empty{min-height:0;margin-top:0!important}
 .tn-status[data-tone=error]{color:var(--red);font-weight:700}
@@ -94,14 +95,14 @@
 
 /* narrower: card stacks under the headline */
 @container (max-width:800px){
-  .pt-hero{grid-template-columns:minmax(0,1fr);gap:26px}
+  .pt-hero{grid-template-columns:minmax(0,1fr);gap:18px}
   .tn{margin-right:12px;max-width:560px}
   .pt-cards{grid-template-columns:repeat(2,1fr)}
   .pt-card:nth-child(3){border-left:0}
   .pt-card:nth-child(n+3){border-top:2px solid var(--ink)}
   .pt-title{font-size:clamp(58px,21.5cqi,150px)}
   .pt-mast{grid-template-columns:minmax(0,1fr);row-gap:4px}
-  .pt-burst{width:min(100%,290px);margin:-4px auto 0;transform:none}
+  .pt-burst{width:min(100%,200px);margin:-4px auto 0;transform:none}
   .pt-sub{font-size:clamp(21px,4.4cqi,32px);margin-top:14px}
   .pt-lede{font-size:clamp(17px,3cqi,22px)}
   .pt-band{grid-template-columns:auto minmax(0,1fr)}
@@ -123,5 +124,24 @@
   .pt-fc-head span{display:block}
   .pt-foot{flex-direction:column;gap:4px}
   .tn-pick{font-size:12.5px;letter-spacing:1.8px}
+  .pt-burst{width:min(100%,150px)}
 }
 @media (prefers-reduced-motion:reduce){.tn-go,.tn-go::after,.pt-stamp,.tn-pick input::after{transition:none!important}}
+
+/* Shared Explore control (#ig-menu) is position:fixed at the bottom left below 960px.
+   Leave room to scroll the Tune In card (and #ig-top) clear of that corner.
+   On short viewports, park it at the top for the first paint so it does not cover
+   the card; tune-in.js then keeps it in whichever corner does not overlap #tune-in.
+   !important beats hub-nav.css, which is injected after this file. */
+@media (max-width:959.98px){
+  html{scroll-padding-bottom:72px}
+  body{padding-bottom:72px}
+  .tn{scroll-margin-bottom:72px}
+}
+/* First paint on short screens: park Explore at the top. JS sets data-ig-menu-dock
+   to bottom/top/hide once it can measure against the card. */
+@media (max-width:959.98px) and (max-height:820px){
+  html:not([data-ig-menu-dock]) #ig-menu{top:calc(12px + env(safe-area-inset-top,0px))!important;bottom:auto!important}
+}
+html[data-ig-menu-dock=top] #ig-menu{top:calc(12px + env(safe-area-inset-top,0px))!important;bottom:auto!important}
+html[data-ig-menu-dock=hide] #ig-menu{visibility:hidden!important}
