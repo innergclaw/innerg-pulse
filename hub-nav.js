@@ -47,7 +47,7 @@
     { label: 'Research + news', items: [
       ['INNERG RESEARCH', 'https://research.innergintel.study/'],
       ['INNERG PULSE', 'https://pulse.innergintel.study/'],
-      ['INNERG JOBS', 'https://pulse.innergintel.study/labor/']
+      ['INNERG JOBS', 'https://pulse.innergintel.study/labor/', { side: false }]
     ]},
     { label: 'Read + watch', items: [
       ['INNERG NEWSLETTER', 'https://innergintelligence.substack.com/'],
