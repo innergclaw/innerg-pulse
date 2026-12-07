@@ -7,7 +7,8 @@
 
 /* top rule + HOME stamp */
 .pt-rule{display:flex;align-items:center;gap:14px;margin-bottom:clamp(10px,1.6cqi,20px)}
-.pt-rule-title{font:700 13px/1 var(--mono);letter-spacing:3.5px;text-transform:uppercase;padding-bottom:6px;border-bottom:2px solid var(--ink);white-space:nowrap}
+.pt-rule-title{display:flex;align-items:center;gap:9px;font:700 13px/1 var(--mono);letter-spacing:3.5px;text-transform:uppercase;padding-bottom:6px;border-bottom:2px solid var(--ink);white-space:nowrap}
+.pt-emblem{display:block;width:36px;height:36px;flex:none;border-radius:50%}
 .pt-rule-line{flex:1;height:1px;background:var(--ink);margin-top:-6px}
 .pt-stamp{position:relative;flex:none;display:block;transform:rotate(3deg);margin:-6px 0 -8px;padding:7px 14px 5px;border:3px solid var(--red);color:var(--red);font:900 22px/1 var(--serif);letter-spacing:3px;text-decoration:none;background:var(--cream);filter:url(#rough-sm);transition:transform .25s var(--pop),background .2s,color .2s}
 .pt-stamp::after{content:"";position:absolute;inset:3px;border:1px solid var(--red)}
@@ -111,9 +112,10 @@
 }
 @container (max-width:560px){
   .pt-rule{flex-wrap:wrap;row-gap:8px}
-  .pt-rule-title{font-size:10.5px;letter-spacing:1.6px;white-space:normal;order:2;flex:1 1 100%}
+  .pt-rule-title{font-size:10.5px;line-height:1.2;letter-spacing:1.2px;white-space:normal;flex:1 1 0;min-width:0}
+  .pt-emblem{width:30px;height:30px}
   .pt-rule-line{display:none}
-  .pt-stamp{order:1;margin:0 0 0 auto;font-size:18px;padding:6px 11px 4px}
+  .pt-stamp{margin:0 0 0 auto;font-size:18px;padding:6px 11px 4px}
   .pt-cards{grid-template-columns:1fr;margin-right:9px}
   .pt-card{border-left:0!important}
   .pt-card:nth-child(n+2){border-top:2px solid var(--ink)}

@@ -51,7 +51,7 @@
     ]},
     { label: 'Read + watch', items: [
       ['INNERG NEWSLETTER', 'https://innergintelligence.substack.com/'],
-      ['YouTube', 'https://www.youtube.com/@innergintel']
+      ['YOUTUBE', 'https://www.youtube.com/@innergintel']
     ]}
   ];
   window.INNERG_NAV_LINKS = LINKS;
@@ -292,7 +292,12 @@
     var head = el('div', 'ig-side-head');
     var brand = el('a', 'ig-brand');
     brand.href = HOME;
-    brand.appendChild(el('span', 'ig-mark'));
+    var emblem = el('img', 'ig-emblem');
+    emblem.src = new URL('assets/innerg-emblem.webp', script.src).href;
+    emblem.width = 44;
+    emblem.height = 44;
+    emblem.alt = '';
+    brand.appendChild(emblem);
     brand.appendChild(el('span', '', 'INNERG INTEL'));
     head.appendChild(brand);
     var close = el('button', 'ig-close');
@@ -303,16 +308,6 @@
     var nav = el('nav', 'side-nav');
     nav.setAttribute('aria-label', 'INNERG INTEL sites');
     renderSide(nav);
-    var stay = el('p', 'side-label', 'Stay close');
-    var ul = el('ul'); var li = el('li'); var a = el('a', '', 'Sign up for emails');
-    if (d.footer === 'off') {
-      a.href = PULSE_FORM;
-      a.appendChild(svg(EXT));
-    } else {
-      a.href = '#ig-signup';
-    }
-    li.appendChild(a); ul.appendChild(li);
-    nav.appendChild(stay); nav.appendChild(ul);
     inner.appendChild(nav);
     var foot = el('div', 'ig-side-foot');
     var motto = el('p');

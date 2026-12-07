@@ -11,6 +11,7 @@
 #ig-side .ig-side-inner{display:flex;flex-direction:column;gap:1rem;min-height:100%;padding:1.5rem 1.4rem 1.4rem}
 #ig-side .ig-side-head{display:flex;align-items:center;justify-content:space-between;gap:.75rem}
 #ig-side .ig-brand,#ig-foot .ig-brand{display:inline-flex;align-items:center;gap:.6rem;color:inherit;font:800 .78rem/1.2 var(--ig-sans);letter-spacing:.14em;text-decoration:none;white-space:nowrap}
+#ig-side .ig-emblem{display:block;width:44px;height:44px;flex:none;border-radius:50%}
 #ig-side .ig-mark,#ig-foot .ig-mark{width:.7rem;height:.7rem;background:var(--ig-red);flex:none}
 #ig-side .side-nav ul{list-style:none;margin:0;padding:0}
 #ig-side .side-nav li{border-bottom:1px solid var(--ig-line);margin:0}
