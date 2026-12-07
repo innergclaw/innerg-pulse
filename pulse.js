@@ -54,11 +54,13 @@ export const LIST_SCHEDULES = {
 };
 
 export function listsFromForm(form) {
-  const pulse = Boolean(form?.querySelector("[name=list_pulse]")?.checked);
-  const tech = Boolean(form?.querySelector("[name=list_tech]")?.checked);
-  const wisdom = Boolean(form?.querySelector("[name=list_wisdom]")?.checked);
-  const ownyourweb = Boolean(form?.querySelector("[name=list_oyw]")?.checked);
-  const labor = Boolean(form?.querySelector("[name=list_labor]")?.checked);
+  // A list may have more than one checkbox (the homepage maps STOCKS and TRADING-DAY UPDATES to PULSE).
+  const on = (name) => [...(form?.querySelectorAll(`[name=${name}]`) || [])].some((box) => box.checked);
+  const pulse = on("list_pulse");
+  const tech = on("list_tech");
+  const wisdom = on("list_wisdom");
+  const ownyourweb = on("list_oyw");
+  const labor = on("list_labor");
   return { pulse, tech, wisdom, ownyourweb, labor };
 }
 

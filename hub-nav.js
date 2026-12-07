@@ -1,4 +1,6 @@
 /*! hub-nav.js v2.0.5 (2026-12-05) ~ INNERG INTEL shared navigation.
+ * LOCAL CHANGE (innerg-pulse, 2026-12-07, not yet in the canonical copy): the Pulse chip targets #tune-in
+ * (the homepage Tune In card) and falls back to #signup-panel (/labor/). Port to innerg-intel-study before the next sync.
  * Canonical source: innergclaw/innerg-intel-study, assets/hub-nav.js + assets/hub-nav.css.
  * Every INNERG INTEL site keeps an identical copy of both files (sync with
  * scripts/sync-hub-nav.sh in innerg-intel-study). Edit links ONLY in LINKS below.
@@ -29,7 +31,7 @@
   window.__hubNav = true;
 
   var HOME = 'https://innergintel.study/';
-  var PULSE_FORM = 'https://pulse.innergintel.study/#signup-panel';
+  var PULSE_FORM = 'https://pulse.innergintel.study/#tune-in';
   var NEWSLETTER = 'https://innergintelligence.substack.com/subscribe';
   var NEWSLETTER_EMBED = 'https://innergintelligence.substack.com/embed';
 
@@ -230,11 +232,11 @@
     card.appendChild(hint);
     var pulsePanel = el('div', 'ig-panel');
     pulsePanel.hidden = true;
-    var local = document.getElementById('signup-panel');
+    var local = document.getElementById('tune-in') || document.getElementById('signup-panel');
     if (local) {
       pulsePanel.appendChild(el('p', 'ig-panel-copy', 'The Pulse signup form is on this page.'));
       var go = el('a', 'ig-panel-link', 'Go to the Pulse form');
-      go.href = '#signup-panel';
+      go.href = '#' + local.id;
       pulsePanel.appendChild(go);
     } else {
       pulsePanel.appendChild(el('p', 'ig-panel-copy', 'Sign up for market news on INNERG Pulse.'));
