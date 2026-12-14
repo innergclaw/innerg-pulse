@@ -1,93 +1,273 @@
 {
   "cuts": [
     {
-      "company": "Wiener Bike Parts",
-      "sector": "Consumer",
-      "country": "DE",
-      "people": 160,
-      "date": "2026-11-27",
-      "url": "https://www.merkur.de/bayern/wiener-bike-parts-schliesst-160-kuendigungen-in-sennfeld-94612533.html",
+      "company": "XL Games",
+      "sector": "Gaming",
+      "country": "KR",
+      "people": null,
+      "date": "2026-12-14",
+      "url": "https://news.mtn.co.kr/article/2026121412260382031",
       "source": "news"
     },
     {
-      "company": "SAP",
-      "sector": "Tech",
+      "company": "BASF",
+      "sector": "Manufacturing",
       "country": "DE",
       "people": null,
-      "date": "2026-11-26",
-      "url": "https://nypost.com/2026/11/26/business/sap-weighs-axing-at-least-10000-jobs-in-massive-ai-overhaul-report/",
+      "date": "2026-12-11",
+      "url": "https://www.tagesspiegel.de/berlin/berliner-wirtschaft/arbeitsplatze-sollen-nach-indien-wandern-basf-baut-laut-gewerkschaft-2000-stellen-in-berlin-ab-16397662.html",
       "source": "news"
     },
     {
-      "company": "Swiggy",
-      "sector": "Retail",
-      "country": "IN",
-      "people": 340,
-      "date": "2026-11-26",
-      "url": "https://www.financialexpress.com/business/industry-swiggys-instamart-lays-off-340-amid-ai-push-shift-to-inventory-model-4395160/",
+      "company": "Sumber Masanda Jaya",
+      "sector": "Manufacturing",
+      "country": "ID",
+      "people": 600,
+      "date": "2026-12-11",
+      "url": "https://tegal.inews.id/read/736550/600-buruh-pabrik-pt-smj-brebes-terkena-phk-ribuan-menyusul",
       "source": "news"
     },
     {
-      "company": "74Software",
-      "sector": "Tech",
-      "country": "FR",
-      "people": 350,
-      "date": "2026-11-26",
-      "url": "https://www.74software.com/sites/default/files/financial_documents/26112026_PR_SBSEfficiencyPlan_EN.pdf",
-      "source": "news"
-    },
-    {
-      "company": "AirAsia Philippines",
+      "company": "Flexitgo",
       "sector": null,
-      "country": "PH",
-      "people": null,
-      "date": "2026-11-26",
-      "url": "https://www.abs-cbn.com/news/business/2026/11/26/airasia-philippines-to-cut-jobs-amid-high-fuel-costs-currency-pressures-1512",
+      "country": "LT",
+      "people": 275,
+      "date": "2026-12-11",
+      "url": "https://www.lrt.lt/naujienos/verslas/4/3141231/bankrutuojanti-statybos-bendrove-flexitgo-atleidzia-visus-275-darbuotojus",
       "source": "news"
     },
     {
-      "company": "Penske Logistics",
+      "company": "Marelli",
+      "sector": "Manufacturing",
+      "country": "DE",
+      "people": 230,
+      "date": "2026-12-11",
+      "url": "https://www.gea.de/neckar-alb/wirtschaft-in-der-region_artikel,-marelli-will-230-arbeitspl%C3%A4tze-in-reutlingen-streichen-_arid,7178819.html",
+      "source": "news"
+    },
+    {
+      "company": "GPX",
+      "sector": "Manufacturing",
+      "country": "TH",
+      "people": 188,
+      "date": "2026-12-11",
+      "url": "https://www.khaosod.co.th/update-news/news_10500163",
+      "source": "news"
+    },
+    {
+      "company": "Fiege",
+      "sector": "Transport",
+      "country": "DE",
+      "people": 1250,
+      "date": "2026-12-10",
+      "url": "https://www1.wdr.de/nrw/ruhrgebiet/kreis-unna/fiege-unna-logistik-jobs-weg-100.html",
+      "source": "news"
+    },
+    {
+      "company": "iQor",
       "sector": null,
       "country": "US",
-      "people": 199,
-      "date": "2026-11-25",
-      "url": "https://www.twc.texas.gov/data-reports/warn-notice",
+      "people": 536,
+      "date": "2026-12-10",
+      "url": "https://ncbusinessdesk.com/news/iqor-permanent-layoffs-536-charlotte-workers/",
       "source": "warn"
     },
     {
-      "company": "Teva",
-      "sector": "Health & Pharma",
-      "country": "IL",
-      "people": 150,
-      "date": "2026-11-25",
-      "url": "https://www.ynetnews.com/business/article/hygtmue1xl",
+      "company": "OP Pohjola",
+      "sector": "Finance",
+      "country": "FI",
+      "people": 247,
+      "date": "2026-12-10",
+      "url": "https://yle.fi/a/74-20261715",
       "source": "news"
     },
     {
-      "company": "Vestas",
+      "company": "Vertex",
+      "sector": "Tech",
+      "country": "US",
+      "people": 140,
+      "date": "2026-12-10",
+      "url": "https://longbridge.com/en/news/308391084.md",
+      "source": "news"
+    },
+    {
+      "company": "Nutrien",
+      "sector": "Retail",
+      "country": "BR",
+      "people": 800,
+      "date": "2026-12-09",
+      "url": "https://www.theagribiz.com/international/nutrien-exits-brazil-farm-retail-cutting-800-jobs/",
+      "source": "news"
+    },
+    {
+      "company": "Spotify",
+      "sector": "Media & Entertainment",
+      "country": "SE",
+      "people": 400,
+      "date": "2026-12-09",
+      "url": "https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/",
+      "source": "news"
+    },
+    {
+      "company": "CBA Meubles",
       "sector": "Manufacturing",
-      "country": "PL",
+      "country": "FR",
       "people": null,
-      "date": "2026-11-25",
-      "url": "https://wszczecinie.pl/gigantyczne-zwolnienia-w-szczecinie-vestas-zmienia-model-operacyjny-i-pozbywa-sie-znacznej-czesci-pracownikow/56763",
+      "date": "2026-12-09",
+      "url": "https://actu.fr/economie/pas-de-reprise-pour-le-fabricant-nordiste-de-meubles-en-kit-cba-meubles-270-salaries-bientot-licencies_65163499.html",
       "source": "news"
     },
     {
-      "company": "Group Jansen",
-      "sector": null,
-      "country": "BE",
-      "people": 128,
-      "date": "2026-11-25",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/11/25/group-jansen-zonhoven-faillissement-183-medewerkers/",
-      "source": "news"
-    },
-    {
-      "company": "Seatrium",
+      "company": "Marelli",
       "sector": "Manufacturing",
-      "country": "SG",
-      "people": 220,
-      "date": "2026-11-24",
-      "url": "https://www.humanresourcesonline.net/seatrium-announces-workforce-redesign-programme-with-2-reduction-in-singapore-workforce",
+      "country": "IT",
+      "people": 249,
+      "date": "2026-12-09",
+      "url": "https://www.fim-cisl.it/2026/12/09/marelli-annunciati-249-esuberi-per-riorganizzazione-aziendale-chiusura-dello-stabilimento-di-venaria-stellantis-reinternalizza-siti-sospensioni-servono-garanzie-su-occupazione-e-investimenti/",
+      "source": "news"
+    },
+    {
+      "company": "Moon Active",
+      "sector": "Gaming",
+      "country": "IL",
+      "people": 200,
+      "date": "2026-12-09",
+      "url": "https://www.calcalistech.com/ctechnews/article/3k4g03qhm",
+      "source": "news"
+    },
+    {
+      "company": "Wantable",
+      "sector": "Retail",
+      "country": "US",
+      "people": 196,
+      "date": "2026-12-09",
+      "url": "https://dwd.wisconsin.gov/sites/default/files/2026-12/2026120902.pdf",
+      "source": "warn"
+    },
+    {
+      "company": "SBT",
+      "sector": "Media & Entertainment",
+      "country": "BR",
+      "people": null,
+      "date": "2026-12-09",
+      "url": "https://sjsp.org.br/sbt-anuncia-antecipacao-de-demissoes-e-encena-falsa-negociacao-com-sindicatos/",
+      "source": "news"
+    },
+    {
+      "company": "Hovis Bakeries",
+      "sector": "Consumer",
+      "country": "GB",
+      "people": 160,
+      "date": "2026-12-09",
+      "url": "https://www.thegrocer.co.uk/news/hovis-bakeries-to-cut-160-delivery-jobs-in-first-post-merger-restructure/726784.article",
+      "source": "news"
+    },
+    {
+      "company": "Hilding Anders Belgium",
+      "sector": "Manufacturing",
+      "country": "BE",
+      "people": null,
+      "date": "2026-12-09",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/kruisem-matrassenfabrikant-hilding-anders-belgium-failliet/",
+      "source": "news"
+    },
+    {
+      "company": "Puumerkki",
+      "sector": "Retail",
+      "country": "FI",
+      "people": null,
+      "date": "2026-12-09",
+      "url": "https://www.karjalainen.fi/paikalliset/10029636",
+      "source": "news"
+    },
+    {
+      "company": "Record TV",
+      "sector": "Media & Entertainment",
+      "country": "BR",
+      "people": 110,
+      "date": "2026-12-09",
+      "url": "https://www.poder360.com.br/poder-midia/record-prepara-110-demissoes-para-o-1o-trimestre-de-2027/",
+      "source": "news"
+    },
+    {
+      "company": "Volkswagen",
+      "sector": "Manufacturing",
+      "country": "DE",
+      "people": 7500,
+      "date": "2026-12-08",
+      "url": "https://www.volkswagen-group.com/de/pressemitteilungen/volkswagen-group-beschleunigt-die-umsetzung-des-zukunftsplans-und-erhoeht-prognose-fuer-2026-20906",
+      "source": "news"
+    },
+    {
+      "company": "Foster Farms",
+      "sector": "Manufacturing",
+      "country": "US",
+      "people": null,
+      "date": "2026-12-08",
+      "url": "https://abc30.com/story/foster-farms-closing-belgravia-plant-southwest-fresno/20132187/",
+      "source": "news"
+    },
+    {
+      "company": "BEST Crowd Management",
+      "sector": null,
+      "country": "US",
+      "people": 716,
+      "date": "2026-12-08",
+      "url": "https://workforce.alabama.gov/documents/warn-list/",
+      "source": "warn"
+    },
+    {
+      "company": "Citi",
+      "sector": "Finance",
+      "country": "PL",
+      "people": 600,
+      "date": "2026-12-08",
+      "url": "https://bnbn.pl/citi-zwolnienia-grupowe-600-osob-warszawa-olsztyn-citibank-europe/",
+      "source": "news"
+    },
+    {
+      "company": "Sherman Medical Center",
+      "sector": "Health & Pharma",
+      "country": "US",
+      "people": null,
+      "date": "2026-12-08",
+      "url": "https://www.nbcdfw.com/news/local/sherman-medical-center-employees-face-uncertain-future-after-sudden-closure/4116824/",
+      "source": "news"
+    },
+    {
+      "company": "Genera Energy",
+      "sector": "Manufacturing",
+      "country": "US",
+      "people": 177,
+      "date": "2026-12-08",
+      "url": "https://manufacturingdispatch.com/news/genera-energy-closes-vonore-tennessee-molded-fiber-plant/",
+      "source": "warn"
+    },
+    {
+      "company": "GHM",
+      "sector": "Manufacturing",
+      "country": "FR",
+      "people": 110,
+      "date": "2026-12-08",
+      "url": "https://france3-regions.franceinfo.fr/grand-est/haute-marne/un-coup-de-massue-144-suppressions-de-postes-prevues-en-haute-marne-chez-ghm-la-celebre-fonderie-de-patrimoine-urbain-parisien-3463334.html",
+      "source": "news"
+    },
+    {
+      "company": "Merlin",
+      "sector": "Tech",
+      "country": "US",
+      "people": 100,
+      "date": "2026-12-08",
+      "url": "https://www.boston.com/news/business/2026/12/10/boston-autonomous-flight-company-cuts-half-its-workforce/",
+      "source": "news"
+    },
+    {
+      "company": "Yahoo",
+      "sector": "Tech",
+      "country": "US",
+      "people": null,
+      "date": "2026-12-08",
+      "url": "https://finance.yahoo.com/technology/articles/exclusive-yahoo-cuts-nearly-10-155853372.html",
       "source": "news"
     }
   ],
@@ -235,13 +415,13 @@
   ],
   "snapshot": {
     "asOf": "30 Nov 2026",
-    "laidOff7d": 1547,
+    "laidOff7d": 14784,
     "newJobs7d": 46214,
-    "impactedSector": "Tech",
-    "impactedCount": 350,
+    "impactedSector": "Manufacturing",
+    "impactedCount": 9054,
     "topHirer": "Walmart",
     "topHirerNew": 1361,
-    "trackedCuts": 319,
+    "trackedCuts": 349,
     "boards": 3462
   }
 }
