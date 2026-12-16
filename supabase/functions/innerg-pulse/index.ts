@@ -46,8 +46,8 @@ Deno.serve((req) => handlePulse(req, {
     user,
   }),
   revokeSession: (accessToken: string) => revokeAuthSession({ authUrl, anonKey, fetchImpl: fetch, accessToken }),
-  // Flag, default OFF: the welcome email is only sent when the secret PULSE_WELCOME_ISSUE is exactly "on".
-  ...((Deno.env.get("PULSE_WELCOME_ISSUE") ?? "").trim().toLowerCase() === "on" ? {
+  // Flag, default ON (prepared, not deployed): the welcome email is sent unless the secret PULSE_WELCOME_ISSUE is exactly "off".
+  ...((Deno.env.get("PULSE_WELCOME_ISSUE") ?? "").trim().toLowerCase() !== "off" ? {
     sendWelcome: async (email: string) => {
       const pass = Deno.env.get("PULSE_GMAIL_APP_PASSWORD") ?? "";
       if (!pass) return;
