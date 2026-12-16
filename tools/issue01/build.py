@@ -25,7 +25,7 @@ def head(base, title, desc, path, extra=""):
   <meta name="theme-color" content="#1B1715" />
   <title>{E(title)}</title>
   <meta name="description" content="{E(desc)}" />
-  <script>/* Preview builds (any host but the live domain) stay out of search. On the raw.githack preview, folder links get index.html so the pages connect. No effect on pulse.innergintel.study. */if(location.hostname!=="pulse.innergintel.study"){{var m=document.createElement("meta");m.name="robots";m.content="noindex, nofollow";document.head.appendChild(m);if(/githack\\.com$/.test(location.hostname))document.addEventListener("DOMContentLoaded",function(){{document.querySelectorAll("a[href]").forEach(function(a){{var h=a.getAttribute("href"),p=h.split("#");if(/^[a-z]+:/i.test(h)||p[0]==="")return;if(/\\/$/.test(p[0]))a.setAttribute("href",p[0]+"index.html"+(p.length>1?"#"+p[1]:""));}});}});}}</script>
+  <script>/* Preview builds (any host but the live domain) stay out of search. */if(location.hostname!=="pulse.innergintel.study"){{var m=document.createElement("meta");m.name="robots";m.content="noindex, nofollow";document.head.appendChild(m);}}</script>
   <meta property="og:title" content="{E(title)}" />
   <meta property="og:description" content="{E(desc)}" />
   <meta property="og:type" content="website" />
