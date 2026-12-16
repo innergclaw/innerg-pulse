@@ -27,8 +27,8 @@ Deno.serve((req) => handlePulse(req, {
     if (error) throw new Error("confirm_gate_failed");
     return data;
   },
-  activate: async (email: string, authUserId: string, lists: { pulse: boolean, tech: boolean, wisdom: boolean, ownyourweb: boolean, labor: boolean }) => {
-    const { data, error } = await db.rpc("pulse_activate_lists", { p_email: email, p_auth_user_id: authUserId, p_pulse: lists.pulse, p_tech: lists.tech, p_wisdom: lists.wisdom, p_ownyourweb: lists.ownyourweb, p_labor: lists.labor });
+  activate: async (email: string, authUserId: string, lists: { pulse: boolean, tech: boolean, wisdom: boolean, ownyourweb: boolean, labor: boolean, magazine: boolean }) => {
+    const { data, error } = await db.rpc("pulse_activate_lists", { p_email: email, p_auth_user_id: authUserId, p_pulse: lists.pulse, p_tech: lists.tech, p_wisdom: lists.wisdom, p_ownyourweb: lists.ownyourweb, p_labor: lists.labor, p_magazine: lists.magazine === true });
     if (error) throw new Error("activate_failed");
     return data;
   },

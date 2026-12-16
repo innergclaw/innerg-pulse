@@ -124,7 +124,7 @@ def home():
         for w, who, said, v, c in SCORE)
     out = head(b, "INNERG INTEL PULSE ~ It's here. Adapt or ... not.",
                "The magazine of InnerG Intel. News, our own research and the latest numbers on superintelligence, automation, the new era of finance and living with agents. Issue 01, January 2027.",
-               "", '  <link rel="preload" as="image" href="assets/issue-01/cover-issue01-600.webp" type="image/webp" />\n  <script type="module" src="pulse.js?v=pulse-14"></script>\n')
+               "", '  <link rel="preload" as="image" href="assets/issue-01/cover-issue01-600.webp" type="image/webp" />\n  <script type="module" src="pulse.js?v=pulse-15"></script>\n')
     out += f"""
 <body class="pz" data-pulse-page="signup">
   <a class="skip" href="#main">Skip to content</a>
@@ -269,7 +269,7 @@ def home():
           <legend>Choose what to receive</legend>
           <label><input type="checkbox" name="list_pulse" id="pick-stocks" /><span>Market Pulse</span></label>
           <label><input type="checkbox" name="list_labor" id="pick-jobs" /><span>Labor Brief + Jobs</span></label>
-          <label><input type="checkbox" name="want_magazine" id="pick-magazine" /><span>The Magazine</span> <em class="soon">New</em></label>
+          <label><input type="checkbox" name="list_magazine" id="pick-magazine" /><span>The Magazine</span> <em class="soon">New</em></label>
           <!-- Upcoming lists: hidden until the backend has them (see tune-in.js). -->
           <label class="tn-upcoming"><input type="checkbox" name="want_notes" id="pick-notes" /><span>Nasirr&rsquo;s Notes</span></label>
           <label class="tn-upcoming"><input type="checkbox" name="want_newsletters" id="pick-newsletters" /><span>Newsletters</span></label>
@@ -298,7 +298,7 @@ def home():
   </div>
   </main>
 {footer(b, "003")}
-{tail(b, '<script defer src="tune-in.js?v=i1-1"></script>\n')}"""
+{tail(b, '<script defer src="tune-in.js?v=mag-1"></script>\n')}"""
     write("index.html", out)
 
 # ---------- issue 01 ----------
