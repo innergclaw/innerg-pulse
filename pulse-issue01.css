@@ -310,3 +310,22 @@ html[data-ig-menu-dock=hide] body.pz #ig-menu{visibility:hidden!important}
   .offer-grid{grid-template-columns:1fr;gap:24px}
   .offer-cover img{max-width:200px}
 }
+
+/* Issue 01 preview + lock wall (Dec 16, 2026). Locked thumbnails are blurred and darkened in the file itself. */
+.lockwall{margin:40px auto 10px;max-width:1000px;border:1px solid var(--rule);background:var(--panel);padding:36px 28px 30px;box-shadow:inset 0 0 60px rgba(0,0,0,.5)}
+.lock-cta{text-align:center;max-width:640px;margin:0 auto 28px}
+.lock-big{display:inline-flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:50%;background:var(--signal);color:var(--ink);margin-bottom:14px}
+.lock-big .lock-ico{width:32px;height:32px}
+.lock-cta h3{font-size:clamp(32px,4.2vw,52px);margin:0 0 10px;color:var(--cream)}
+.lock-cta p{margin:0 0 20px;font-style:italic;font-size:20px}
+.lock-cta .btn{margin:0 auto}
+.locks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.lock{position:relative;overflow:hidden;background:#0b0a09;border:1px solid var(--rule);aspect-ratio:160/206;scroll-margin-top:90px}
+.lock img{display:block;width:100%;height:100%;object-fit:cover}
+.lock::after{content:"";position:absolute;inset:0;background:rgba(5,4,12,.38);pointer-events:none}
+.lock-badge{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);z-index:2;display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:var(--signal);color:var(--ink);box-shadow:0 4px 14px rgba(0,0,0,.6)}
+.lock-ico{width:24px;height:24px;display:block}
+.lock-pg{position:absolute;right:8px;bottom:6px;z-index:2;font-family:var(--sans);font-weight:800;font-size:13px;color:var(--cream)}
+.lock-foot{text-align:center;margin:26px 0 0}
+@media (max-width:980px){.locks{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:760px){.locks{grid-template-columns:repeat(2,1fr);gap:10px}.lockwall{padding:26px 14px 22px}.lock-badge{width:40px;height:40px}}
