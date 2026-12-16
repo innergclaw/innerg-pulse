@@ -27,8 +27,8 @@ Deno.serve((req) => handlePulse(req, {
     if (error) throw new Error("confirm_gate_failed");
     return data;
   },
-  activate: async (email: string, authUserId: string, lists: { pulse: boolean, tech: boolean, wisdom: boolean, ownyourweb: boolean, labor: boolean }) => {
-    const { data, error } = await db.rpc("pulse_activate_lists", { p_email: email, p_auth_user_id: authUserId, p_pulse: lists.pulse, p_tech: lists.tech, p_wisdom: lists.wisdom, p_ownyourweb: lists.ownyourweb, p_labor: lists.labor });
+  activate: async (email: string, authUserId: string, lists: { pulse: boolean, tech: boolean, wisdom: boolean, ownyourweb: boolean, labor: boolean, magazine: boolean }) => {
+    const { data, error } = await db.rpc("pulse_activate_lists", { p_email: email, p_auth_user_id: authUserId, p_pulse: lists.pulse, p_tech: lists.tech, p_wisdom: lists.wisdom, p_ownyourweb: lists.ownyourweb, p_labor: lists.labor, p_magazine: lists.magazine === true });
     if (error) throw new Error("activate_failed");
     return data;
   },
@@ -46,8 +46,8 @@ Deno.serve((req) => handlePulse(req, {
     user,
   }),
   revokeSession: (accessToken: string) => revokeAuthSession({ authUrl, anonKey, fetchImpl: fetch, accessToken }),
-  // Flag, default OFF: the welcome email is only sent when the secret PULSE_WELCOME_ISSUE is exactly "on".
-  ...((Deno.env.get("PULSE_WELCOME_ISSUE") ?? "").trim().toLowerCase() === "on" ? {
+  // Flag, default ON (prepared, not deployed): the welcome email is sent unless the secret PULSE_WELCOME_ISSUE is exactly "off".
+  ...((Deno.env.get("PULSE_WELCOME_ISSUE") ?? "").trim().toLowerCase() !== "off" ? {
     sendWelcome: async (email: string) => {
       const pass = Deno.env.get("PULSE_GMAIL_APP_PASSWORD") ?? "";
       if (!pass) return;

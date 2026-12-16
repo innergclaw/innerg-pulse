@@ -61,7 +61,8 @@ export function listsFromForm(form) {
   const wisdom = on("list_wisdom");
   const ownyourweb = on("list_oyw");
   const labor = on("list_labor");
-  return { pulse, tech, wisdom, ownyourweb, labor };
+  const magazine = on("list_magazine");
+  return { pulse, tech, wisdom, ownyourweb, labor, magazine };
 }
 
 
@@ -258,7 +259,7 @@ export function boot(doc = document) {
     const codeInput = doc.getElementById("code");
     const sentTo = doc.getElementById("sent-to");
     let pendingEmail = "";
-    let pendingLists = { pulse: true, tech: false, wisdom: false, ownyourweb: false, labor: false };
+    let pendingLists = { pulse: true, tech: false, wisdom: false, ownyourweb: false, labor: false, magazine: false };
     wireSelectAll(emailForm, doc);
 
     const subscribe = async (email) => {

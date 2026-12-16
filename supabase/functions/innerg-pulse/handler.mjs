@@ -79,13 +79,14 @@ export function readLists(value) {
   const wisdom = v.wisdom === true;
   const ownyourweb = v.ownyourweb === true;
   const labor = v.labor === true;
-  if (!pulse && !tech && !wisdom && !ownyourweb && !labor) return { pulse: true, tech: false, wisdom: false, ownyourweb: false, labor: false };
-  return { pulse, tech, wisdom, ownyourweb, labor };
+  const magazine = v.magazine === true;
+  if (!pulse && !tech && !wisdom && !ownyourweb && !labor && !magazine) return { pulse: true, tech: false, wisdom: false, ownyourweb: false, labor: false, magazine: false };
+  return { pulse, tech, wisdom, ownyourweb, labor, magazine };
 }
 
 export function readList(value) {
   const list = String(value ?? "all").trim().toLowerCase();
-  return ["pulse", "tech", "wisdom", "ownyourweb", "labor", "all"].includes(list) ? list : "all";
+  return ["pulse", "tech", "wisdom", "ownyourweb", "labor", "magazine", "all"].includes(list) ? list : "all";
 }
 
 function publicStatus(kind) {

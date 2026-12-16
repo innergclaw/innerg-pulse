@@ -1,47 +1,13 @@
 // INNERG PULSE homepage "Tune In" card. Glue only: the send-code flow lives in pulse.js and talks to the
-// existing innerg-pulse edge function, which accepts five lists (pulse, tech, wisdom, ownyourweb, labor).
+// existing innerg-pulse edge function, which accepts the lists (pulse, tech, wisdom, ownyourweb, labor, and magazine once staged).
 // Wired: MARKET PULSE -> pulse, LABOR BRIEF + JOBS -> labor (input names list_pulse / list_labor, read by pulse.js).
 //
-// NOT wired yet: THE MAGAZINE (approved by Mr G, Dec 16, 2026). The backend has no magazine list, so the box
-// is named want_magazine and pulse.js never sends it. This file says so on the page instead of pretending.
-// To wire it: add the list to the edge function and the pulse_subscribers table, then rename the input to the
-// new list_* key and read it in listsFromForm (pulse.js). Then set MAGAZINE_OPEN to true.
+// THE MAGAZINE is wired (staged, Dec 16, 2026): the box is named list_magazine and pulse.js sends lists.magazine.
+// The backend saves it once the wants_magazine migration is applied and the magazine-aware innerg-pulse is deployed.
 //
 // NASIRR'S NOTES and NEWSLETTERS stay hidden (.tn-upcoming) until the backend has those lists.
-var MAGAZINE_OPEN = false;
 
 (function () {
-  var form = document.getElementById("email-form");
-  var note = document.getElementById("tn-note");
-  var status = document.getElementById("panel-status");
-  var mag = document.getElementById("pick-magazine");
-  var wired = ["pick-stocks", "pick-jobs"].map(function (id) { return document.getElementById(id); });
-
-  function anyWired() { return wired.some(function (b) { return b && b.checked; }); }
-  function magOnly() { return !MAGAZINE_OPEN && mag && mag.checked && !anyWired(); }
-  function paintNote() {
-    if (!note) return;
-    var show = !MAGAZINE_OPEN && mag && mag.checked;
-    note.hidden = !show;
-    note.textContent = show
-      ? "THE MAGAZINE list opens soon, so that pick is not saved yet." + (anyWired() ? " Your other picks will be." : " Pick MARKET PULSE or LABOR BRIEF + JOBS to join today.")
-      : "";
-  }
-  if (form) {
-    [mag].concat(wired).forEach(function (b) { if (b) b.addEventListener("change", paintNote); });
-    paintNote();
-    // Capture phase: runs before pulse.js. A Magazine-only pick has nothing the backend can save.
-    form.addEventListener("submit", function (e) {
-      if (!magOnly()) return;
-      e.preventDefault();
-      e.stopImmediatePropagation();
-      if (status) {
-        status.textContent = "THE MAGAZINE list is not open yet. Pick MARKET PULSE or LABOR BRIEF + JOBS to join.";
-        status.dataset.tone = "error";
-      }
-    }, true);
-  }
-
   // Keep the shared Explore button (#ig-menu) from covering the Tune In card.
   // Default is the hub-nav position (bottom left). If that box hits the card,
   // park the button at the top left instead (html[data-ig-menu-dock]). If both
