@@ -14,6 +14,8 @@ COVER_ALT = ("PULSE Issue 01, January 2027 cover. A glowing pink and gold planet
              "Cover lines: The $828 billion year, Living with agents, Money gets an upgrade, The prophets of 1983. "
              "Plus: the Labor Brief, Market Pulse, new fiction.")
 NOT_ADVICE = "PULSE and Market Pulse are for education only and are not investment advice."
+PREVIEW_PAGES = 4  # Issue 01 is for subscribers: pages 1 to 4 are the public preview, pages 5 to 24 are locked.
+LOCK_SVG = '<svg class="lock-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="2.2"/><rect x="4.5" y="10" width="15" height="10.5" rx="1.5" fill="currentColor"/></svg>'
 BEAT = '<svg class="beat" viewBox="0 0 1200 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 24 H760 L778 24 L790 6 L804 44 L818 2 L830 30 L840 24 H1200"/></svg>'
 
 def head(base, title, desc, path, extra=""):
@@ -41,7 +43,7 @@ def head(base, title, desc, path, extra=""):
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="{FONTS}" rel="stylesheet" />
-  <link rel="stylesheet" href="{base}pulse-issue01.css?v=i1-2" />
+  <link rel="stylesheet" href="{base}pulse-issue01.css?v=i1-3" />
 {extra}</head>"""
 
 def topbar(base, current):
@@ -135,7 +137,7 @@ def home():
         <div class="mast"><small>INNERG INTEL</small><p class="pulse" aria-hidden="true">PULSE</p><p class="issue">Issue 01 &middot; January 2027</p></div>
         <h1 id="h-hero" class="head"><span class="sr">INNERG INTEL PULSE: </span>It's here. <span>Adapt or ... not.</span></h1>
         <p class="lede">The heartbeat of the INNERG INTEL ecosystem. Now a magazine.</p>
-        <div class="btns"><a class="btn primary" href="issue-01/">Read Issue 01 free</a><a class="btn ghost" href="#tune-in">Tune in free</a></div>
+        <div class="btns"><a class="btn primary" href="issue-01/">Preview Issue 01</a><a class="btn ghost" href="#tune-in">Tune in free</a></div>
       </div>
       <div class="coverwrap">
         <picture>
@@ -243,9 +245,9 @@ def home():
       </div>
       <div>
         <p class="kicker">Issue 01 &middot; January 2027</p>
-        <h2 id="h-offer" class="head">Read Issue 01 <span>free</span></h2>
-        <p class="deck">Free to read online, before and after physical copies launch on January 18, 2027.</p>
-        <div class="btns"><a class="btn primary" href="issue-01/">Read Issue 01 free</a><a class="btn ghost" href="assets/issue-01/PULSE_Issue01_Jan2027.pdf" download>Download the PDF (6.2 MB)</a></div>
+        <h2 id="h-offer" class="head">Preview Issue 01</h2>
+        <p class="deck">Preview Issue 01 online. Subscribe for the full issue.</p>
+        <div class="btns"><a class="btn primary" href="issue-01/">Preview Issue 01</a><a class="btn ghost" href="#tune-in">Subscribe for the full issue</a></div>
         <p class="fine">All 24 pages. <a href="issue-01/#contents">Full contents</a></p>
       </div>
     </div>
@@ -309,16 +311,15 @@ def issue():
     contents = "\n".join(f'        <li><a href="#p{p}"><span class="pg">{p}</span><span class="t">{E(t)}</span></a></li>' for p, t in CONTENTS)
     covers = "\n".join(f'        <li><b>{E(t)}</b><span>~ {E(s)}</span></li>' for t, s in C.COVER_LINES)
     fw = "\n".join(f"      <p>{E(p)}</p>" for p in C.FIRST_WORD)
-    moves = "\n".join(
-        f'        <li><input type="checkbox" id="mv{i}" /><label for="mv{i}">{E(t)}</label><p>{E(d)}</p></li>'
-        for i, (t, d) in enumerate(C.LAST_ITEMS, 1))
-    sign = "<br />".join(E(x) for x in C.LAST_SIGN.split("\n"))
     srcs = "\n".join(f"        <li><b>{E(t)}</b><span>{E(s)}</span></li>" for t, s in C.SOURCES)
     pages = "\n".join(
         f'      <figure id="p{n}"><img src="{b}assets/issue-01/pages/p{n:02d}.webp" width="1000" height="1289" loading="{"eager" if n == 1 else "lazy"}" decoding="async" alt="PULSE Issue 01, page {n}{" (cover)" if n == 1 else ""}" /><figcaption>Page {n} of 24</figcaption></figure>'
-        for n in range(1, 25))
+        for n in range(1, PREVIEW_PAGES + 1))
+    locks = "\n".join(
+        f'        <li class="lock" id="p{n}"><img src="{b}assets/issue-01/locked/lock-p{n:02d}.webp" width="160" height="206" loading="lazy" decoding="async" alt="Locked page {n}" /><span class="lock-badge" aria-hidden="true">{LOCK_SVG}</span><span class="lock-pg" aria-hidden="true">{n}</span></li>'
+        for n in range(PREVIEW_PAGES + 1, 25))
     out = head(b, "Issue 01 ~ It's here. Adapt or ... not. | INNERG INTEL PULSE",
-               "PULSE Issue 01, January 2027. Free to read online: the superintelligence buildout, living with agents, the new stablecoin rules, the prophets of 1983, the Labor Brief, Market Pulse and new fiction.",
+               "Preview PULSE Issue 01, January 2027: the cover, contents and First Word. Subscribe for the full issue: the superintelligence buildout, living with agents, the new stablecoin rules, the prophets of 1983, the Labor Brief, Market Pulse and new fiction.",
                "issue-01/")
     out += f"""
 <body class="pz">
@@ -331,8 +332,8 @@ def issue():
       <div>
         <p class="kicker">Issue 01 &middot; January 2027</p>
         <h1 id="h1" class="head">It's here. <span>Adapt or ... not.</span></h1>
-        <p class="deck">Free to read online, before and after physical copies launch on January 18, 2027.</p>
-        <div class="btns" style="margin-top:26px"><a class="btn primary" href="#read">Read Issue 01 free</a><a class="btn ghost" href="{b}assets/issue-01/PULSE_Issue01_Jan2027.pdf" download>Download the PDF (6.2 MB)</a></div>
+        <p class="deck">Preview Issue 01 online. Subscribe for the full issue.</p>
+        <div class="btns" style="margin-top:26px"><a class="btn primary" href="#read">Preview Issue 01</a><a class="btn ghost" href="{b}#tune-in">Subscribe for the full issue</a></div>
         <p class="notice"><b>Note:</b> {NOT_ADVICE}</p>
       </div>
       <div class="coverwrap" style="margin:0">
@@ -354,7 +355,7 @@ def issue():
       <ol class="contents">
 {contents}
       </ol>
-      <p class="src">Page numbers match the print issue. Each one jumps to that page in the reader below.</p>
+      <p class="src">Page numbers match the print issue. Pages 1 to 4 are the preview. Later pages are locked and jump to the lock wall below.</p>
     </div>
     <div>
       <p class="kicker">On the cover</p>
@@ -378,26 +379,26 @@ def issue():
   </section>
 
   {BEAT}
-  <section aria-labelledby="h-lw">
-    <p class="kicker">{E(C.LAST_KICKER)} &middot; Page 22</p>
-    <h2 id="h-lw" class="head" style="font-size:clamp(40px,5vw,66px);margin-bottom:10px">{E(C.LAST_TITLE)}</h2>
-    <p class="deck" style="font-style:italic;font-size:22px;margin:0 0 20px">{E(C.LAST_INTRO)}</p>
-    <ol class="checklist">
-{moves}
-    </ol>
-    <p class="prose" style="margin-top:18px"><span class="sign" style="font-size:18px">{sign}</span></p>
-    <p class="fine">The boxes are for you. Nothing is saved or sent.</p>
-  </section>
-
-  {BEAT}
   <section id="read" aria-labelledby="h-read" style="scroll-margin-top:80px">
     <div class="sechead">
-      <div><p class="kicker">Read free</p><h2 id="h-read" class="head">The full issue</h2></div>
-      <a class="textlink" href="{b}assets/issue-01/PULSE_Issue01_Jan2027.pdf" download>Download the PDF</a>
+      <div><p class="kicker">Preview</p><h2 id="h-read" class="head">Preview Issue 01</h2></div>
+      <a class="textlink" href="{b}#tune-in">Subscribe for the full issue</a>
     </div>
-    <p class="fine" style="margin-bottom:18px">All 24 pages. Physical copies launch January 18, 2027.</p>
+    <p class="fine" style="margin-bottom:18px">Pages 1 to 4 of 24: the cover, the inside page, the contents and First Word. Physical copies launch January 18, 2027.</p>
     <div class="reader">
 {pages}
+    </div>
+    <div class="lockwall" id="locked" aria-labelledby="h-locked">
+      <div class="lock-cta">
+        <span class="lock-big" aria-hidden="true">{LOCK_SVG}</span>
+        <h3 id="h-locked" class="head">The rest of Issue 01 is for subscribers</h3>
+        <p>Pages 5 to 24 are locked. Subscribe to unlock the full issue.</p>
+        <a class="btn primary" href="{b}#tune-in">Subscribe to unlock the full issue</a>
+      </div>
+      <ul class="locks" aria-label="Locked pages 5 to 24">
+{locks}
+      </ul>
+      <p class="lock-foot"><a class="btn ghost" href="{b}#tune-in">Subscribe to unlock the full issue</a></p>
     </div>
   </section>
 
@@ -574,7 +575,7 @@ def issues():
         <ul class="covers" style="margin:14px 0 22px">
 {chr(10).join(f'          <li><b>{E(t)}</b><span>~ {E(s)}</span></li>' for t, s in C.COVER_LINES)}
         </ul>
-        <a class="btn primary" href="{b}issue-01/">Read Issue 01</a>
+        <a class="btn primary" href="{b}issue-01/">Preview Issue 01</a>
       </div>
     </article>
   </section>
