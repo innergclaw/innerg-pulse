@@ -288,3 +288,25 @@ html[data-ig-menu-dock=hide] body.pz #ig-menu{visibility:hidden!important}
   .score td:nth-child(2){font-weight:800}
   .score td:nth-child(4):not(:last-child){color:var(--grey)}
 }
+
+/* Home in 8 sections (Dec 16, 2026). Layout only. */
+.hero .lede.body{font-style:normal;font-size:clamp(19px,1.8vw,22px);max-width:46ch;margin:22px 0 22px}
+.isnot.single{grid-template-columns:1fr}
+.isnot.single > div + div{border:0}
+#is .isnot.single h3{color:var(--signal)}
+#is-not .isnot.single h3{color:var(--pink)}
+.isnot.single ul{columns:1}
+.offer{padding:56px 0;background:linear-gradient(180deg,var(--ink),#2A0F4A 60%,var(--ink))}
+.offer-grid{display:grid;grid-template-columns:260px 1fr;gap:48px;align-items:center}
+.offer-cover{margin:0}
+.offer-cover img{width:100%;max-width:260px}
+.offer h2{font-size:clamp(44px,6vw,84px);margin:4px 0 14px}
+.offer .deck{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.1vw,25px);line-height:1.4;max-width:40ch;margin:0 0 24px}
+.offer .btns{margin-bottom:10px}
+.offer .fine a{color:var(--signal)}
+#lists,#signal,#issue,#is,#is-not{scroll-margin-top:80px}
+@media (max-width:760px){
+  .offer{padding:40px 0}
+  .offer-grid{grid-template-columns:1fr;gap:24px}
+  .offer-cover img{max-width:200px}
+}
