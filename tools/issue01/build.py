@@ -41,7 +41,7 @@ def head(base, title, desc, path, extra=""):
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="{FONTS}" rel="stylesheet" />
-  <link rel="stylesheet" href="{base}pulse-issue01.css?v=i1-1" />
+  <link rel="stylesheet" href="{base}pulse-issue01.css?v=i1-2" />
 {extra}</head>"""
 
 def topbar(base, current):
@@ -129,13 +129,12 @@ def home():
   <div class="pz-grain" aria-hidden="true"></div>
 {topbar(b, "home")}
   <main id="main">
-  <section class="hero stars" aria-labelledby="h-hero">
+  <section class="hero stars" id="clarity" aria-labelledby="h-hero" data-section="1 clarity">
     <div class="wrap grid">
       <div>
         <div class="mast"><small>INNERG INTEL</small><p class="pulse" aria-hidden="true">PULSE</p><p class="issue">Issue 01 &middot; January 2027</p></div>
         <h1 id="h-hero" class="head"><span class="sr">INNERG INTEL PULSE: </span>It's here. <span>Adapt or ... not.</span></h1>
         <p class="lede">The heartbeat of the INNERG INTEL ecosystem. Now a magazine.</p>
-        <p class="body">News you can use. Our own ideas and research. The latest numbers on superintelligence, automation, the new era of finance, and what it means to live and work next to agents.</p>
         <div class="btns"><a class="btn primary" href="issue-01/">Read Issue 01 free</a><a class="btn ghost" href="#tune-in">Tune in free</a></div>
       </div>
       <div class="coverwrap">
@@ -151,7 +150,29 @@ def home():
 
   <div class="wrap">
   {BEAT}
-  <section id="issue" aria-labelledby="h-issue">
+  <section id="signal" data-section="2 problem" aria-labelledby="h-signal">
+    <div class="sechead"><div><p class="kicker">From Issue 01</p><h2 id="h-signal" class="head">Signal</h2></div></div>
+    <div class="signal">
+{sig}
+    </div>
+  </section>
+
+  {BEAT}
+  <section id="is-not" aria-labelledby="h-isnot">
+    <div class="isnot single">
+      <div><h3 id="h-isnot" class="head">PULSE is not</h3><ul><li>Hype. Fear. Guessing dressed up as news.</li><li>When we do not know something, we say so.</li><li>When it is our opinion, you will be able to tell.</li></ul></div>
+    </div>
+  </section>
+
+  {BEAT}
+  <section id="is" data-section="3 solution" aria-labelledby="h-is">
+    <div class="isnot single">
+      <div><h3 id="h-is" class="head">PULSE is</h3><ul><li>News you can use.</li><li>Our own ideas and research.</li><li>The latest numbers, each with a source and a date.</li></ul></div>
+    </div>
+  </section>
+
+  {BEAT}
+  <section id="issue" data-section="4 key features" aria-labelledby="h-issue">
     <div class="sechead">
       <div><p class="kicker">Issue 01 &middot; January 2027</p><h2 id="h-issue" class="head">In this issue</h2></div>
       <a class="textlink" href="issue-01/#contents">Full contents</a>
@@ -164,22 +185,6 @@ def home():
   </section>
 
   {BEAT}
-  <section id="signal" aria-labelledby="h-signal">
-    <div class="sechead"><div><p class="kicker">From Issue 01</p><h2 id="h-signal" class="head">Signal</h2></div></div>
-    <div class="signal">
-{sig}
-    </div>
-  </section>
-
-  {BEAT}
-  <section aria-label="What PULSE is and is not">
-    <div class="isnot">
-      <div><h3 class="head">PULSE is</h3><ul><li>News you can use.</li><li>Our own ideas and research.</li><li>The latest numbers, each with a source and a date.</li></ul></div>
-      <div><h3 class="head">PULSE is not</h3><ul><li>Hype. Fear. Guessing dressed up as news.</li><li>When we do not know something, we say so.</li><li>When it is our opinion, you will be able to tell.</li></ul></div>
-    </div>
-  </section>
-
-  {BEAT}
   <section id="market" aria-labelledby="h-market" style="scroll-margin-top:80px">
     <div class="market">
       <p class="kicker">Market Pulse &middot; The data and money section</p>
@@ -189,17 +194,10 @@ def home():
     </div>
   </section>
 
-  {BEAT}
-  <section id="lists" aria-labelledby="h-lists">
-    <div class="sechead"><div><p class="kicker">In your inbox</p><h2 id="h-lists" class="head">Every day between issues</h2></div><a class="textlink" href="#tune-in">Pick your lists</a></div>
-    <div class="lists">
-{lists}
-    </div>
-  </section>
   </div>
 
   <div class="checker" aria-hidden="true" style="margin-top:46px"></div>
-  <section class="origins" aria-labelledby="h-origins">
+  <section class="origins" id="origins-teaser" data-section="5 social proof" aria-labelledby="h-origins">
     <div class="wrap grid">
       <div>
         <p class="kicker">Where this comes from</p>
@@ -221,8 +219,41 @@ def home():
   </section>
   <div class="checker" aria-hidden="true"></div>
 
+  <div class="wrap">
+  {BEAT}
+  <section id="lists" data-section="6 how it works" aria-labelledby="h-lists">
+    <div class="sechead"><div><p class="kicker">In your inbox</p><h2 id="h-lists" class="head">Every day between issues</h2></div><a class="textlink" href="#tune-in">Pick your lists</a></div>
+    <div class="lists">
+{lists}
+    </div>
+  </section>
+
+  </div>
+
+  <div class="checker" aria-hidden="true"></div>
+  <section class="offer" id="offer" aria-labelledby="h-offer" data-section="7 offer">
+    <div class="wrap offer-grid">
+      <div class="coverwrap offer-cover">
+        <a href="issue-01/" tabindex="-1" aria-hidden="true">
+        <picture>
+          <source type="image/webp" srcset="assets/issue-01/cover-issue01-600.webp 600w" sizes="(max-width: 760px) 60vw, 260px" />
+          <img src="assets/issue-01/cover-issue01-700.jpg" width="600" height="780" alt="" loading="lazy" />
+        </picture>
+        </a>
+      </div>
+      <div>
+        <p class="kicker">Issue 01 &middot; January 2027</p>
+        <h2 id="h-offer" class="head">Read Issue 01 <span>free</span></h2>
+        <p class="deck">Free to read online, before and after physical copies launch on January 18, 2027.</p>
+        <div class="btns"><a class="btn primary" href="issue-01/">Read Issue 01 free</a><a class="btn ghost" href="assets/issue-01/PULSE_Issue01_Jan2027.pdf" download>Download the PDF (6.2 MB)</a></div>
+        <p class="fine">All 24 pages. <a href="issue-01/#contents">Full contents</a></p>
+      </div>
+    </div>
+  </section>
+  <div class="checker" aria-hidden="true"></div>
+
   <div class="wrap" style="padding:56px 0 20px">
-  <section class="tune" id="tune-in" aria-labelledby="tn-title">
+  <section class="tune" id="tune-in" data-section="8 final call to action" aria-labelledby="tn-title">
     <div>
       <h2 id="tn-title" class="head">Tune in.</h2>
       <p class="deck">Free. Pick what you want. Leave anytime.</p>

@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:ital,wght@0,400;0,600;0,800;0,900;1,800;1,900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="pulse-issue01.css?v=i1-1" />
+  <link rel="stylesheet" href="pulse-issue01.css?v=i1-2" />
   <link rel="preload" as="image" href="assets/issue-01/cover-issue01-600.webp" type="image/webp" />
   <script type="module" src="pulse.js?v=pulse-14"></script>
 </head>
@@ -36,13 +36,12 @@
     </div>
   </header>
   <main id="main">
-  <section class="hero stars" aria-labelledby="h-hero">
+  <section class="hero stars" id="clarity" aria-labelledby="h-hero" data-section="1 clarity">
     <div class="wrap grid">
       <div>
         <div class="mast"><small>INNERG INTEL</small><p class="pulse" aria-hidden="true">PULSE</p><p class="issue">Issue 01 &middot; January 2027</p></div>
         <h1 id="h-hero" class="head"><span class="sr">INNERG INTEL PULSE: </span>It's here. <span>Adapt or ... not.</span></h1>
         <p class="lede">The heartbeat of the INNERG INTEL ecosystem. Now a magazine.</p>
-        <p class="body">News you can use. Our own ideas and research. The latest numbers on superintelligence, automation, the new era of finance, and what it means to live and work next to agents.</p>
         <div class="btns"><a class="btn primary" href="issue-01/">Read Issue 01 free</a><a class="btn ghost" href="#tune-in">Tune in free</a></div>
       </div>
       <div class="coverwrap">
@@ -58,7 +57,31 @@
 
   <div class="wrap">
   <svg class="beat" viewBox="0 0 1200 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 24 H760 L778 24 L790 6 L804 44 L818 2 L830 30 L840 24 H1200"/></svg>
-  <section id="issue" aria-labelledby="h-issue">
+  <section id="signal" data-section="2 problem" aria-labelledby="h-signal">
+    <div class="sechead"><div><p class="kicker">From Issue 01</p><h2 id="h-signal" class="head">Signal</h2></div></div>
+    <div class="signal">
+        <article class="sig"><p class="num">$556.2B</p><h3>The bill for the brains</h3><p>Through the first three quarters of 2026, Amazon, Alphabet, Meta, Microsoft and SpaceX spent a combined $556.2 billion on capital expenditure.</p><cite class="src">Business Insider, via Yahoo Finance, Oct 30, 2026</cite></article>
+        <article class="sig"><p class="num">2 in 10</p><h3>Agents at work, not at scale</h3><p>Nearly nine in ten organizations use SI regularly in at least one part of the business. Only about two in ten say their agents have reached the scaling stage.</p><cite class="src">McKinsey &amp; Company, Aug 25, 2026</cite></article>
+        <article class="sig"><p class="num">-6,000</p><h3>A flat month for jobs</h3><p>US employers shed a net 6,000 jobs in November 2026 while unemployment held at 4.0%. The December report lands January 8, 2027.</p><cite class="src">US Bureau of Labor Statistics, Dec 4, 2026</cite></article>
+    </div>
+  </section>
+
+  <svg class="beat" viewBox="0 0 1200 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 24 H760 L778 24 L790 6 L804 44 L818 2 L830 30 L840 24 H1200"/></svg>
+  <section id="is-not" aria-labelledby="h-isnot">
+    <div class="isnot single">
+      <div><h3 id="h-isnot" class="head">PULSE is not</h3><ul><li>Hype. Fear. Guessing dressed up as news.</li><li>When we do not know something, we say so.</li><li>When it is our opinion, you will be able to tell.</li></ul></div>
+    </div>
+  </section>
+
+  <svg class="beat" viewBox="0 0 1200 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 24 H760 L778 24 L790 6 L804 44 L818 2 L830 30 L840 24 H1200"/></svg>
+  <section id="is" data-section="3 solution" aria-labelledby="h-is">
+    <div class="isnot single">
+      <div><h3 id="h-is" class="head">PULSE is</h3><ul><li>News you can use.</li><li>Our own ideas and research.</li><li>The latest numbers, each with a source and a date.</li></ul></div>
+    </div>
+  </section>
+
+  <svg class="beat" viewBox="0 0 1200 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 24 H760 L778 24 L790 6 L804 44 L818 2 L830 30 L840 24 H1200"/></svg>
+  <section id="issue" data-section="4 key features" aria-labelledby="h-issue">
     <div class="sechead">
       <div><p class="kicker">Issue 01 &middot; January 2027</p><h2 id="h-issue" class="head">In this issue</h2></div>
       <a class="textlink" href="issue-01/#contents">Full contents</a>
@@ -74,24 +97,6 @@
   </section>
 
   <svg class="beat" viewBox="0 0 1200 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 24 H760 L778 24 L790 6 L804 44 L818 2 L830 30 L840 24 H1200"/></svg>
-  <section id="signal" aria-labelledby="h-signal">
-    <div class="sechead"><div><p class="kicker">From Issue 01</p><h2 id="h-signal" class="head">Signal</h2></div></div>
-    <div class="signal">
-        <article class="sig"><p class="num">$556.2B</p><h3>The bill for the brains</h3><p>Through the first three quarters of 2026, Amazon, Alphabet, Meta, Microsoft and SpaceX spent a combined $556.2 billion on capital expenditure.</p><cite class="src">Business Insider, via Yahoo Finance, Oct 30, 2026</cite></article>
-        <article class="sig"><p class="num">2 in 10</p><h3>Agents at work, not at scale</h3><p>Nearly nine in ten organizations use SI regularly in at least one part of the business. Only about two in ten say their agents have reached the scaling stage.</p><cite class="src">McKinsey &amp; Company, Aug 25, 2026</cite></article>
-        <article class="sig"><p class="num">-6,000</p><h3>A flat month for jobs</h3><p>US employers shed a net 6,000 jobs in November 2026 while unemployment held at 4.0%. The December report lands January 8, 2027.</p><cite class="src">US Bureau of Labor Statistics, Dec 4, 2026</cite></article>
-    </div>
-  </section>
-
-  <svg class="beat" viewBox="0 0 1200 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 24 H760 L778 24 L790 6 L804 44 L818 2 L830 30 L840 24 H1200"/></svg>
-  <section aria-label="What PULSE is and is not">
-    <div class="isnot">
-      <div><h3 class="head">PULSE is</h3><ul><li>News you can use.</li><li>Our own ideas and research.</li><li>The latest numbers, each with a source and a date.</li></ul></div>
-      <div><h3 class="head">PULSE is not</h3><ul><li>Hype. Fear. Guessing dressed up as news.</li><li>When we do not know something, we say so.</li><li>When it is our opinion, you will be able to tell.</li></ul></div>
-    </div>
-  </section>
-
-  <svg class="beat" viewBox="0 0 1200 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 24 H760 L778 24 L790 6 L804 44 L818 2 L830 30 L840 24 H1200"/></svg>
   <section id="market" aria-labelledby="h-market" style="scroll-margin-top:80px">
     <div class="market">
       <p class="kicker">Market Pulse &middot; The data and money section</p>
@@ -101,21 +106,10 @@
     </div>
   </section>
 
-  <svg class="beat" viewBox="0 0 1200 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 24 H760 L778 24 L790 6 L804 44 L818 2 L830 30 L840 24 H1200"/></svg>
-  <section id="lists" aria-labelledby="h-lists">
-    <div class="sechead"><div><p class="kicker">In your inbox</p><h2 id="h-lists" class="head">Every day between issues</h2></div><a class="textlink" href="#tune-in">Pick your lists</a></div>
-    <div class="lists">
-        <article class="list"><p class="n">01</p><h3>Market Pulse</h3><p>Premarket, midday and close, every weekday. The numbers, simple and clear.</p></article>
-        <article class="list"><p class="n">02</p><h3>The Labor Brief</h3><p>Every Monday. Who is cutting, who is hiring. Every row links to its source.</p></article>
-        <article class="list"><p class="n">03</p><h3>Jobs</h3><p>Opportunities and new openings as they go out.</p></article>
-        <article class="list"><p class="n">04</p><h3>Nasirr&#x27;s Notes</h3><p>Written notes with insight, perspective and context.</p></article>
-        <article class="list"><p class="n">05</p><h3>The Magazine</h3><p>New issues and releases, to you first.</p><span class="tag">New</span></article>
-    </div>
-  </section>
   </div>
 
   <div class="checker" aria-hidden="true" style="margin-top:46px"></div>
-  <section class="origins" aria-labelledby="h-origins">
+  <section class="origins" id="origins-teaser" data-section="5 social proof" aria-labelledby="h-origins">
     <div class="wrap grid">
       <div>
         <p class="kicker">Where this comes from</p>
@@ -140,8 +134,45 @@
   </section>
   <div class="checker" aria-hidden="true"></div>
 
+  <div class="wrap">
+  <svg class="beat" viewBox="0 0 1200 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 24 H760 L778 24 L790 6 L804 44 L818 2 L830 30 L840 24 H1200"/></svg>
+  <section id="lists" data-section="6 how it works" aria-labelledby="h-lists">
+    <div class="sechead"><div><p class="kicker">In your inbox</p><h2 id="h-lists" class="head">Every day between issues</h2></div><a class="textlink" href="#tune-in">Pick your lists</a></div>
+    <div class="lists">
+        <article class="list"><p class="n">01</p><h3>Market Pulse</h3><p>Premarket, midday and close, every weekday. The numbers, simple and clear.</p></article>
+        <article class="list"><p class="n">02</p><h3>The Labor Brief</h3><p>Every Monday. Who is cutting, who is hiring. Every row links to its source.</p></article>
+        <article class="list"><p class="n">03</p><h3>Jobs</h3><p>Opportunities and new openings as they go out.</p></article>
+        <article class="list"><p class="n">04</p><h3>Nasirr&#x27;s Notes</h3><p>Written notes with insight, perspective and context.</p></article>
+        <article class="list"><p class="n">05</p><h3>The Magazine</h3><p>New issues and releases, to you first.</p><span class="tag">New</span></article>
+    </div>
+  </section>
+
+  </div>
+
+  <div class="checker" aria-hidden="true"></div>
+  <section class="offer" id="offer" aria-labelledby="h-offer" data-section="7 offer">
+    <div class="wrap offer-grid">
+      <div class="coverwrap offer-cover">
+        <a href="issue-01/" tabindex="-1" aria-hidden="true">
+        <picture>
+          <source type="image/webp" srcset="assets/issue-01/cover-issue01-600.webp 600w" sizes="(max-width: 760px) 60vw, 260px" />
+          <img src="assets/issue-01/cover-issue01-700.jpg" width="600" height="780" alt="" loading="lazy" />
+        </picture>
+        </a>
+      </div>
+      <div>
+        <p class="kicker">Issue 01 &middot; January 2027</p>
+        <h2 id="h-offer" class="head">Read Issue 01 <span>free</span></h2>
+        <p class="deck">Free to read online, before and after physical copies launch on January 18, 2027.</p>
+        <div class="btns"><a class="btn primary" href="issue-01/">Read Issue 01 free</a><a class="btn ghost" href="assets/issue-01/PULSE_Issue01_Jan2027.pdf" download>Download the PDF (6.2 MB)</a></div>
+        <p class="fine">All 24 pages. <a href="issue-01/#contents">Full contents</a></p>
+      </div>
+    </div>
+  </section>
+  <div class="checker" aria-hidden="true"></div>
+
   <div class="wrap" style="padding:56px 0 20px">
-  <section class="tune" id="tune-in" aria-labelledby="tn-title">
+  <section class="tune" id="tune-in" data-section="8 final call to action" aria-labelledby="tn-title">
     <div>
       <h2 id="tn-title" class="head">Tune in.</h2>
       <p class="deck">Free. Pick what you want. Leave anytime.</p>
