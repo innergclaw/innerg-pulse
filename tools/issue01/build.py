@@ -73,7 +73,7 @@ def footer(base, no, extra_note=""):
 
 def tail(base, extra=""):
     return f"""  <noscript><p class="fine wrap">JavaScript is required to confirm your email.</p></noscript>
-  <script src="{base}hub-nav.js?v=jobs-footer-1" defer></script>
+  <script src="{base}hub-nav.js?v=nofootcard-1" defer></script>
 {extra}</body>
 </html>
 """
