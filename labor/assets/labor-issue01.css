@@ -1,0 +1,52 @@
+/* Labor Brief in the PULSE Issue 01 look (Dec 2026). Loaded last on /labor/ and /labor/method.html.
+   Look only: copy, ids, classes, data (feed.json, boards.json) and the sign-up flow are unchanged.
+   Works by remapping the Style A tokens from site.css and labor-a.css to the Issue 01 palette. */
+:root{
+  --cream:#1B1715;--sheet:#26201B;--ink:#E8DBB0;--red:#FDF904;--mute:#A39882;--sky:#05040C;
+  --peach:#F191AF;--coral:#F191AF;
+  --serif:"Source Serif 4",Georgia,serif;
+  --garamond:"Source Serif 4",Georgia,serif;
+  --mono:"Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --display:"Anton",Impact,"Arial Narrow",sans-serif;
+  --panel:#26201B;--rule:#4A4237;--signal:#FDF904;--pink:#F191AF;--gold:#EAB016;--grey:#A39882;--paper:#F3EBDD;
+  color-scheme:dark}
+html,body{background:#1B1715}
+body{color:#E8DBB0;font-family:var(--serif);font-weight:400}
+::selection{background:#FDF904;color:#1B1715}
+:focus-visible{outline:3px solid #FDF904!important;outline-offset:3px}
+.skip-link{background:#FDF904;color:#1B1715}
+.grain{opacity:.07;mix-blend-mode:overlay;filter:invert(1)}
+.burst-wrap{opacity:.5}
+.burst-wrap::before{opacity:.25}
+/* header: starfield strip with checker band under it */
+.top{background:linear-gradient(180deg,#05040C,#2A0F4A);border-bottom:0;box-shadow:0 14px 0 -0px transparent}
+.top::after{content:"";position:absolute;left:0;right:0;bottom:-14px;height:14px;pointer-events:none;
+  background:repeating-conic-gradient(#F3EBDD 0 25%,#1B1715 0 50%) 0 0/14px 14px}
+.brand{color:#FDF904!important;font-family:"Inter",sans-serif;font-weight:900;font-style:italic;letter-spacing:-.02em}
+.brand span{color:#E8DBB0!important}
+.top nav a{font-family:"Inter",sans-serif;font-style:italic;font-weight:800;letter-spacing:.05em;color:#E8DBB0}
+.top nav a[aria-current=page]{color:#FDF904}
+.top nav a.get-email{background:#FDF904;color:#1B1715!important}
+/* headlines in Anton, labels in Inter italic */
+h1:not(#ig-foot *),h2:not(#ig-foot *),.big{font-family:var(--display)!important;font-weight:400!important;letter-spacing:.005em;text-transform:uppercase;text-shadow:none!important}
+h1:not(#ig-foot *),h2:not(#ig-foot *){color:#E8DBB0}
+.lbl,legend,small,.kicker,.eyebrow{font-family:"Inter",sans-serif;font-style:italic}
+/* buttons: black text on yellow */
+.go,.cta-go,button.go,a.cta-go{background:#FDF904!important;color:#1B1715!important;border-color:#FDF904!important;box-shadow:none!important}
+.go:hover,.cta-go:hover{background:#fff!important;border-color:#fff!important}
+input[type=email],input[type=text],input[type=search]{background:#1B1715!important;color:#E8DBB0!important;border-color:#4A4237!important}
+input::placeholder{color:#A39882!important;opacity:1}
+input[type=email]:focus,input[type=text]:focus,input[type=search]:focus{border-color:#FDF904!important}
+/* ticker: yellow on black per the brief */
+.marquee{background:#1B1715!important;color:#FDF904!important;border-color:#FDF904!important;font-family:"Inter",sans-serif;font-style:italic;font-weight:900}
+.marquee .mk{background:#FDF904!important;border-color:#FDF904!important}
+/* page footer line (the shared footer from hub-nav.js follows it) */
+.pz-foot-line{max-width:72rem;margin:0 auto;padding:28px 16px 36px;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;
+  font:400 14px/1.5 "Inter",sans-serif;color:#A39882;border-top:1px solid #4A4237}
+.pz-foot-line p{margin:0}
+.pz-foot-line a{color:#E8DBB0}
+.pz-foot-line .tagline{font-family:var(--display);font-size:clamp(22px,2.6vw,32px);line-height:1;text-transform:uppercase;color:#E8DBB0;flex-basis:100%}
+@media (prefers-reduced-motion:reduce){.marquee .mtrack{animation:none!important;transform:none!important}}
+.brand span{background:#FDF904!important;color:#1B1715!important}
+.stat{font-family:var(--display)!important;font-weight:400!important;font-variation-settings:normal;letter-spacing:.01em;color:#FDF904}
+.su-chip input:checked + span{background:#FDF904!important;color:#1B1715!important;border-color:#FDF904!important}
