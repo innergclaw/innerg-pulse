@@ -1,93 +1,93 @@
 {
   "cuts": [
     {
-      "company": "Wiener Bike Parts",
+      "company": "Czech Railways",
+      "sector": "Transport",
+      "country": "CZ",
+      "people": 900,
+      "date": "2026-12-03",
+      "url": "https://www.ceskenoviny.cz/zpravy/2910376",
+      "source": "news"
+    },
+    {
+      "company": "Betfred",
       "sector": "Consumer",
-      "country": "DE",
-      "people": 160,
-      "date": "2026-11-27",
-      "url": "https://www.merkur.de/bayern/wiener-bike-parts-schliesst-160-kuendigungen-in-sennfeld-94612533.html",
-      "source": "news"
-    },
-    {
-      "company": "SAP",
-      "sector": "Tech",
-      "country": "DE",
-      "people": null,
-      "date": "2026-11-26",
-      "url": "https://nypost.com/2026/11/26/business/sap-weighs-axing-at-least-10000-jobs-in-massive-ai-overhaul-report/",
-      "source": "news"
-    },
-    {
-      "company": "Swiggy",
-      "sector": "Retail",
-      "country": "IN",
-      "people": 340,
-      "date": "2026-11-26",
-      "url": "https://www.financialexpress.com/business/industry-swiggys-instamart-lays-off-340-amid-ai-push-shift-to-inventory-model-4395160/",
-      "source": "news"
-    },
-    {
-      "company": "74Software",
-      "sector": "Tech",
-      "country": "FR",
-      "people": 350,
-      "date": "2026-11-26",
-      "url": "https://www.74software.com/sites/default/files/financial_documents/26112026_PR_SBSEfficiencyPlan_EN.pdf",
-      "source": "news"
-    },
-    {
-      "company": "AirAsia Philippines",
-      "sector": null,
-      "country": "PH",
-      "people": null,
-      "date": "2026-11-26",
-      "url": "https://www.abs-cbn.com/news/business/2026/11/26/airasia-philippines-to-cut-jobs-amid-high-fuel-costs-currency-pressures-1512",
-      "source": "news"
-    },
-    {
-      "company": "Penske Logistics",
-      "sector": null,
-      "country": "US",
-      "people": 199,
-      "date": "2026-11-25",
-      "url": "https://www.twc.texas.gov/data-reports/warn-notice",
-      "source": "warn"
-    },
-    {
-      "company": "Teva",
-      "sector": "Health & Pharma",
-      "country": "IL",
+      "country": "GB",
       "people": 150,
-      "date": "2026-11-25",
-      "url": "https://www.ynetnews.com/business/article/hygtmue1xl",
+      "date": "2026-12-03",
+      "url": "https://theigaming.eu/2026/12/03/betfred-job-cuts-head-office/",
       "source": "news"
     },
     {
-      "company": "Vestas",
+      "company": "Flock Safety",
+      "sector": "Tech",
+      "country": "US",
+      "people": 391,
+      "date": "2026-12-02",
+      "url": "https://www.wsbtv.com/news/local/atlanta/flock-announces-layoffs-nearly-400-positions-gone-citing-most-challenging-year-its-had/2CMYJ6ZZJBG3JB4DU45WI3SI4Y/",
+      "source": "news"
+    },
+    {
+      "company": "Syngenta",
       "sector": "Manufacturing",
-      "country": "PL",
+      "country": "GB",
+      "people": 377,
+      "date": "2026-12-02",
+      "url": "https://www.syngenta.com/media/syngenta-cease-operations-grangemouth-uk-site",
+      "source": "news"
+    },
+    {
+      "company": "Ford",
+      "sector": "Manufacturing",
+      "country": "DE",
+      "people": 2300,
+      "date": "2026-12-01",
+      "url": "https://www.wardsauto.com/news/ford-plans-to-end-vehicle-production-in-cologne-in-2028/875979/",
+      "source": "news"
+    },
+    {
+      "company": "Santander",
+      "sector": "Finance",
+      "country": "ES",
+      "people": 2308,
+      "date": "2026-12-01",
+      "url": "https://cincodias.elpais.com/companias/2026-12-01/el-santander-plantea-2308-despidos-en-el-ere-de-sus-filiales-tecnologicas.html",
+      "source": "news"
+    },
+    {
+      "company": "Telia",
+      "sector": "Tech",
+      "country": "FI",
+      "people": 315,
+      "date": "2026-12-01",
+      "url": "https://www.sttinfo.fi/tiedote/72551450/telia-finlandin-muutosneuvottelut-paatokseen?publisherId=69820923&lang=fi",
+      "source": "news"
+    },
+    {
+      "company": "Designwerk Technologies",
+      "sector": "Manufacturing",
+      "country": "CH",
+      "people": 127,
+      "date": "2026-12-01",
+      "url": "https://www.20min.ch/story/lastwagenbauer-winterthurer-volvo-tochter-streicht-127-von-180-stellen-103676667",
+      "source": "news"
+    },
+    {
+      "company": "Keystone RV",
+      "sector": "Manufacturing",
+      "country": "US",
       "people": null,
-      "date": "2026-11-25",
-      "url": "https://wszczecinie.pl/gigantyczne-zwolnienia-w-szczecinie-vestas-zmienia-model-operacyjny-i-pozbywa-sie-znacznej-czesci-pracownikow/56763",
+      "date": "2026-12-01",
+      "url": "https://www.opb.org/article/2026/12/01/business-keystone-rv-jobs-pendleton-oregon/",
       "source": "news"
     },
     {
-      "company": "Group Jansen",
-      "sector": null,
-      "country": "BE",
-      "people": 128,
-      "date": "2026-11-25",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/11/25/group-jansen-zonhoven-faillissement-183-medewerkers/",
-      "source": "news"
-    },
-    {
-      "company": "Seatrium",
-      "sector": "Manufacturing",
-      "country": "SG",
-      "people": 220,
-      "date": "2026-11-24",
-      "url": "https://www.humanresourcesonline.net/seatrium-announces-workforce-redesign-programme-with-2-reduction-in-singapore-workforce",
+      "company": "Amazon",
+      "sector": "Retail",
+      "country": "US",
+      "people": null,
+      "date": "2026-12-01",
+      "url": "https://www.foxbusiness.com/fox-news-tech/amazon-cuts-white-collar-jobs-kindle-books-hr-units-annual-cloud-conference",
       "source": "news"
     }
   ],
@@ -235,13 +235,13 @@
   ],
   "snapshot": {
     "asOf": "30 Nov 2026",
-    "laidOff7d": 1547,
+    "laidOff7d": 6868,
     "newJobs7d": 46214,
-    "impactedSector": "Tech",
-    "impactedCount": 350,
+    "impactedSector": "Manufacturing",
+    "impactedCount": 2804,
     "topHirer": "Walmart",
     "topHirerNew": 1361,
-    "trackedCuts": 319,
+    "trackedCuts": 329,
     "boards": 3462
   }
 }
